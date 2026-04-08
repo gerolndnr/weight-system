@@ -1,0 +1,4 @@
+name: weight-system
+version: '1.0-SNAPSHOT'
+main: com.github.gerolndnr.weightsystem.WeightPlugin
+api-version: '1.21'
